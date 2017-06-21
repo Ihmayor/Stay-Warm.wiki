@@ -1,0 +1,1 @@
+Taking off from the concept of "Endless Embers", yet another 2d simple game about fire. 
